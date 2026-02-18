@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="mr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>चची भाषा मजा मंडळ</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="container">
+      <header class="hero">
+        <p class="tag">भाषेचा खेळ • हशा • कल्पना</p>
+        <h1>चची भाषा मजा मंडळ 🎉</h1>
+        <p>
+          साध्या वाक्यांना भन्नाट <strong>चची भाषा</strong> ट्विस्ट द्या. मित्रांशी खेळा,
+          गुपित बोला आणि भाषेचा हा मजेदार खेळ अनुभवून बघा!
+        </p>
+      </header>
+
+      <section class="card rules">
+        <h2>चच्या भाषेचे नियम</h2>
+        <ol>
+          <li>चच्या भाषेमध्ये प्रत्येक शब्द <strong>च</strong> पासून सुरू होतो.</li>
+          <li>शब्दातील पहिले अक्षर सर्वात शेवटी म्हणले जाते.</li>
+          <li>उरलेली अक्षरे जशीच्या तशी राहतात.</li>
+          <li>कधी कधी पहिला <strong>च</strong> शब्दाच्या लयीनुसार लांबवला जातो.</li>
+        </ol>
+        <p class="example"><strong>उदा:</strong> दिवस = <span>चवसदि</span></p>
+      </section>
+
+      <section class="card examples">
+        <h2>काही उदाहरणे</h2>
+        <div class="example-grid">
+          <article>
+            <h3>सामान्य वाक्य</h3>
+            <p>तुझे नाव काय?</p>
+          </article>
+          <article>
+            <h3>चची भाषेत</h3>
+            <p>चझेतु चवना चयका?</p>
+          </article>
+          <article>
+            <h3>सामान्य वाक्य</h3>
+            <p>आपण एक नवीन योजनेचा वापर करू!</p>
+          </article>
+          <article>
+            <h3>चची भाषेत</h3>
+            <p>चपणआ चकए चवीनन चजनेचायो चपरवा चरूक!</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="card converter">
+        <h2>तुमचे वाक्य बदला ✨</h2>
+        <p>मराठीत वाक्य टाका आणि लगेच चची भाषेतील मजेदार आवृत्ती मिळवा.</p>
+
+        <label for="inputText">इनपुट वाक्य</label>
+        <textarea id="inputText" rows="3" placeholder="उदा. आपण खेळायला जाऊ या"></textarea>
+
+        <button id="convertBtn" type="button">चची भाषेत बदला</button>
+
+        <label for="outputText">आउटपुट</label>
+        <textarea id="outputText" rows="3" readonly placeholder="इथे तुमचा निकाल दिसेल..."></textarea>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
